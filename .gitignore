@@ -1,0 +1,6 @@
+__pycache__/
+.env
+*.key
+*.txt
+scan_*
+audit_report_*
